@@ -1,0 +1,633 @@
+{
+  "settings": {
+    "name": "Ulfatlar u",
+    "tagline": "Restaurant",
+    "established": "2010",
+    "currency": "so'm",
+    "about": {
+      "uz": "Ulfatlar restorani ko'p yillik tarixga ega bo'lib, har bir mehmon o'zini alohida his qiladigan shinam maskan.",
+      "ru": "Ресторан «Ulfatlar» имеет многолетнюю историю — уютное место, где каждый гость чувствует себя особенным.",
+      "en": "Ulfatlar has a long history — a cozy place where every guest feels special."
+    },
+    "phone": "+998 90 000 00 00",
+    "address": "Toshkent sh.",
+    "hours": "10:00 – 23:00",
+    "tables": 12,
+    "callsEnabled": true
+  },
+  "admin": {
+    "username": "admin",
+    "password": "18d8df865e51c40e2a2fbaeb39f53e88:d9e6e8dcc3678d7046df44a7c4d4df2829f6f52863f1ac4cf9bf96445378f93cbcb0a07a105b361ba0904583f2e0de9404bee7be8b39b3b6a773de8042833efb"
+  },
+  "banners": [
+    "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900&q=70&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=900&q=70&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1544025162-d76694265947?w=900&q=70&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900&q=70&auto=format&fit=crop"
+  ],
+  "categories": [
+    {
+      "id": "c_kabob",
+      "order": 4,
+      "name": {
+        "uz": "Kaboblar",
+        "ru": "Шашлыки",
+        "en": "Kebabs"
+      },
+      "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=900&q=70&auto=format&fit=crop"
+    },
+    {
+      "id": "c_milliy",
+      "order": 2,
+      "name": {
+        "uz": "Milliy taomlar",
+        "ru": "Национальные блюда",
+        "en": "National dishes"
+      },
+      "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=900&q=70&auto=format&fit=crop"
+    },
+    {
+      "id": "c_steyk",
+      "order": 3,
+      "name": {
+        "uz": "Steyklar",
+        "ru": "Стейки",
+        "en": "Steaks"
+      },
+      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?w=900&q=70&auto=format&fit=crop"
+    },
+    {
+      "id": "c_salat",
+      "order": 4,
+      "name": {
+        "uz": "Salatlar",
+        "ru": "Салаты",
+        "en": "Salads"
+      },
+      "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=900&q=70&auto=format&fit=crop"
+    },
+    {
+      "id": "c_shorva",
+      "order": 5,
+      "name": {
+        "uz": "Sho'rvalar",
+        "ru": "Супы",
+        "en": "Soups"
+      },
+      "image": "https://images.unsplash.com/photo-1547592180-85f173990554?w=900&q=70&auto=format&fit=crop"
+    },
+    {
+      "id": "c_ichimlik",
+      "order": 6,
+      "name": {
+        "uz": "Ichimliklar",
+        "ru": "Напитки",
+        "en": "Drinks"
+      },
+      "image": "https://images.unsplash.com/photo-1544145945-f90425340c7e?w=900&q=70&auto=format&fit=crop"
+    },
+    {
+      "id": "c_choy",
+      "order": 7,
+      "name": {
+        "uz": "Choylar",
+        "ru": "Чаи",
+        "en": "Teas"
+      },
+      "image": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=900&q=70&auto=format&fit=crop"
+    },
+    {
+      "id": "c_desert",
+      "order": 8,
+      "name": {
+        "uz": "Desertlar",
+        "ru": "Десерты",
+        "en": "Desserts"
+      },
+      "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=900&q=70&auto=format&fit=crop"
+    }
+  ],
+  "products": [
+    {
+      "id": "p_seed1",
+      "categoryId": "c_kabob",
+      "name": {
+        "uz": "Qo'y go'shti kabob",
+        "ru": "Шашлык из баранины",
+        "en": "Lamb kebab"
+      },
+      "desc": {
+        "uz": "Ko'mirda pishirilgan yumshoq qo'y go'shti, piyoz va ko'kat bilan",
+        "ru": "Нежная баранина на углях с луком и зеленью",
+        "en": "Tender charcoal-grilled lamb with onion and herbs"
+      },
+      "price": 28000,
+      "image": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=900&q=70&auto=format&fit=crop",
+      "available": true,
+      "popular": true,
+      "weight": "1 six",
+      "createdAt": 1796819930128
+    },
+    {
+      "id": "p_seed2",
+      "categoryId": "c_kabob",
+      "name": {
+        "uz": "Jigar kabob",
+        "ru": "Шашлык из печени",
+        "en": "Liver kebab"
+      },
+      "desc": {
+        "uz": "",
+        "ru": "",
+        "en": ""
+      },
+      "price": 22000,
+      "image": "https://images.unsplash.com/photo-1603360946369-dc9bb6258143?w=900&q=70&auto=format&fit=crop",
+      "available": true,
+      "popular": false,
+      "weight": "1 six",
+      "createdAt": 1796819929128
+    },
+    {
+      "id": "p_seed3",
+      "categoryId": "c_kabob",
+      "name": {
+        "uz": "Assorti kabob",
+        "ru": "Ассорти шашлык",
+        "en": "Kebab platter"
+      },
+      "desc": {
+        "uz": "Qo'y, mol, tovuq va lyulya kaboblari to'plami",
+        "ru": "Баранина, говядина, курица и люля",
+        "en": "Lamb, beef, chicken and lula kebabs"
+      },
+      "price": 145000,
+      "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=900&q=70&auto=format&fit=crop",
+      "available": true,
+      "popular": true,
+      "weight": "4 kishilik",
+      "createdAt": 1796819928128
+    },
+    {
+      "id": "p_seed4",
+      "categoryId": "c_milliy",
+      "name": {
+        "uz": "To'y oshi",
+        "ru": "Свадебный плов",
+        "en": "Wedding plov"
+      },
+      "desc": {
+        "uz": "Sariq sabzi, no'xat, mayiz va qazi bilan",
+        "ru": "С жёлтой морковью, нутом, изюмом и казы",
+        "en": "With yellow carrot, chickpeas, raisins and kazy"
+      },
+      "price": 45000,
+      "image": "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=900&q=70&auto=format&fit=crop",
+      "available": true,
+      "popular": true,
+      "weight": "400 g",
+      "createdAt": 1796819927128
+    },
+    {
+      "id": "p_seed5",
+      "categoryId": "c_milliy",
+      "name": {
+        "uz": "Manti",
+        "ru": "Манты",
+        "en": "Manti"
+      },
+      "desc": {
+        "uz": "",
+        "ru": "",
+        "en": ""
+      },
+      "price": 35000,
+      "image": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=900&q=70&auto=format&fit=crop",
+      "available": true,
+      "popular": false,
+      "weight": "5 dona",
+      "createdAt": 1796819926128
+    },
+    {
+      "id": "p_seed6",
+      "categoryId": "c_milliy",
+      "name": {
+        "uz": "Lag'mon",
+        "ru": "Лагман",
+        "en": "Lagman"
+      },
+      "desc": {
+        "uz": "",
+        "ru": "",
+        "en": ""
+      },
+      "price": 38000,
+      "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=900&q=70&auto=format&fit=crop",
+      "available": true,
+      "popular": false,
+      "weight": "450 g",
+      "createdAt": 1796819925128
+    },
+    {
+      "id": "p_seed7",
+      "categoryId": "c_steyk",
+      "name": {
+        "uz": "Ribay steyk",
+        "ru": "Стейк Рибай",
+        "en": "Ribeye steak"
+      },
+      "desc": {
+        "uz": "Marmar mol go‘shti, grilda sabzavotlar bilan",
+        "ru": "Мраморная говядина с овощами гриль",
+        "en": "Marbled beef with grilled vegetables"
+      },
+      "price": 185000,
+      "image": "https://images.unsplash.com/photo-1546964124-0cce460f38ef?w=900&q=70&auto=format&fit=crop",
+      "available": true,
+      "popular": true,
+      "weight": "300 g",
+      "createdAt": 1796819924128
+    },
+    {
+      "id": "p_seed8",
+      "categoryId": "c_steyk",
+      "name": {
+        "uz": "Tovuq steyk",
+        "ru": "Куриный стейк",
+        "en": "Chicken steak"
+      },
+      "desc": {
+        "uz": "",
+        "ru": "",
+        "en": ""
+      },
+      "price": 65000,
+      "image": "https://images.unsplash.com/photo-1598103442097-8b74394b95c6?w=900&q=70&auto=format&fit=crop",
+      "available": true,
+      "popular": false,
+      "weight": "250 g",
+      "createdAt": 1796819923128
+    },
+    {
+      "id": "p_seed9",
+      "categoryId": "c_salat",
+      "name": {
+        "uz": "Sezar salati",
+        "ru": "Салат Цезарь",
+        "en": "Caesar salad"
+      },
+      "desc": {
+        "uz": "",
+        "ru": "",
+        "en": ""
+      },
+      "price": 42000,
+      "image": "https://images.unsplash.com/photo-1550304943-4f24f54ddde9?w=900&q=70&auto=format&fit=crop",
+      "available": true,
+      "popular": false,
+      "weight": "280 g",
+      "createdAt": 1796819922128
+    },
+    {
+      "id": "p_seed10",
+      "categoryId": "c_salat",
+      "name": {
+        "uz": "Achchiq-chuchuk",
+        "ru": "Ачичук",
+        "en": "Achichuk"
+      },
+      "desc": {
+        "uz": "",
+        "ru": "",
+        "en": ""
+      },
+      "price": 18000,
+      "image": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=900&q=70&auto=format&fit=crop",
+      "available": true,
+      "popular": false,
+      "weight": "300 g",
+      "createdAt": 1796819921128
+    },
+    {
+      "id": "p_seed11",
+      "categoryId": "c_shorva",
+      "name": {
+        "uz": "Mastava",
+        "ru": "Мастава",
+        "en": "Mastava"
+      },
+      "desc": {
+        "uz": "",
+        "ru": "",
+        "en": ""
+      },
+      "price": 30000,
+      "image": "https://images.unsplash.com/photo-1547592180-85f173990554?w=900&q=70&auto=format&fit=crop",
+      "available": true,
+      "popular": false,
+      "weight": "400 ml",
+      "createdAt": 1796819920128
+    },
+    {
+      "id": "p_seed12",
+      "categoryId": "c_shorva",
+      "name": {
+        "uz": "Qo'y sho'rva",
+        "ru": "Шурпа",
+        "en": "Lamb shurpa"
+      },
+      "desc": {
+        "uz": "",
+        "ru": "",
+        "en": ""
+      },
+      "price": 36000,
+      "image": "https://images.unsplash.com/photo-1604152135912-04a022e23696?w=900&q=70&auto=format&fit=crop",
+      "available": true,
+      "popular": false,
+      "weight": "450 ml",
+      "createdAt": 1796819919128
+    },
+    {
+      "id": "p_seed13",
+      "categoryId": "c_ichimlik",
+      "name": {
+        "uz": "Limonad (uy)",
+        "ru": "Домашний лимонад",
+        "en": "House lemonade"
+      },
+      "desc": {
+        "uz": "",
+        "ru": "",
+        "en": ""
+      },
+      "price": 25000,
+      "image": "https://images.unsplash.com/photo-1621263764928-df1444c5e859?w=900&q=70&auto=format&fit=crop",
+      "available": true,
+      "popular": false,
+      "weight": "1 L",
+      "createdAt": 1796819918128
+    },
+    {
+      "id": "p_seed14",
+      "categoryId": "c_ichimlik",
+      "name": {
+        "uz": "Mineral suv",
+        "ru": "Минеральная вода",
+        "en": "Mineral water"
+      },
+      "desc": {
+        "uz": "",
+        "ru": "",
+        "en": ""
+      },
+      "price": 8000,
+      "image": "https://images.unsplash.com/photo-1564419320461-6870880221ad?w=900&q=70&auto=format&fit=crop",
+      "available": true,
+      "popular": false,
+      "weight": "0.5 L",
+      "createdAt": 1796819917128
+    },
+    {
+      "id": "p_seed15",
+      "categoryId": "c_choy",
+      "name": {
+        "uz": "Ko'k choy",
+        "ru": "Зелёный чай",
+        "en": "Green tea"
+      },
+      "desc": {
+        "uz": "",
+        "ru": "",
+        "en": ""
+      },
+      "price": 6000,
+      "image": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=900&q=70&auto=format&fit=crop",
+      "available": true,
+      "popular": false,
+      "weight": "choynak",
+      "createdAt": 1796819916128
+    },
+    {
+      "id": "p_seed16",
+      "categoryId": "c_choy",
+      "name": {
+        "uz": "Mevali choy",
+        "ru": "Фруктовый чай",
+        "en": "Fruit tea"
+      },
+      "desc": {
+        "uz": "",
+        "ru": "",
+        "en": ""
+      },
+      "price": 28000,
+      "image": "https://images.unsplash.com/photo-1576092768241-dec231879fc3?w=900&q=70&auto=format&fit=crop",
+      "available": true,
+      "popular": true,
+      "weight": "1 L",
+      "createdAt": 1796819915128
+    },
+    {
+      "id": "p_seed17",
+      "categoryId": "c_desert",
+      "name": {
+        "uz": "Muzqaymoq",
+        "ru": "Мороженое",
+        "en": "Ice cream"
+      },
+      "desc": {
+        "uz": "",
+        "ru": "",
+        "en": ""
+      },
+      "price": 22000,
+      "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=900&q=70&auto=format&fit=crop",
+      "available": true,
+      "popular": false,
+      "weight": "3 shar",
+      "createdAt": 1796819914128
+    },
+    {
+      "id": "p_seed18",
+      "categoryId": "c_desert",
+      "name": {
+        "uz": "Chizkeyk",
+        "ru": "Чизкейк",
+        "en": "Cheesecake"
+      },
+      "desc": {
+        "uz": "",
+        "ru": "",
+        "en": ""
+      },
+      "price": 32000,
+      "image": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=900&q=70&auto=format&fit=crop",
+      "available": true,
+      "popular": false,
+      "weight": "150 g",
+      "createdAt": 1796819913128
+    }
+  ],
+  "orders": [
+    {
+      "id": "o_7789daf3e9",
+      "number": 1007,
+      "table": "7",
+      "items": [
+        {
+          "id": "p_seed17",
+          "name": "Muzqaymoq",
+          "price": 22000,
+          "qty": 1
+        }
+      ],
+      "note": "",
+      "guest": "",
+      "total": 22000,
+      "status": "cooking",
+      "createdAt": 1796826852858,
+      "updatedAt": 1796826857335
+    },
+    {
+      "id": "o_7b0516a30d",
+      "number": 1006,
+      "table": "7",
+      "items": [
+        {
+          "id": "p_seed4",
+          "name": "To'y oshi",
+          "price": 45000,
+          "qty": 1
+        }
+      ],
+      "note": "",
+      "guest": "",
+      "total": 45000,
+      "status": "new",
+      "createdAt": 1796825129855,
+      "updatedAt": 1796825129855
+    },
+    {
+      "id": "o_4c860002ab",
+      "number": 1005,
+      "table": "5",
+      "items": [
+        {
+          "id": "p_seed4",
+          "name": "To'y oshi",
+          "price": 45000,
+          "qty": 1
+        }
+      ],
+      "note": "",
+      "guest": "",
+      "total": 45000,
+      "status": "ready",
+      "createdAt": 1796823027660,
+      "updatedAt": 1796823044016
+    },
+    {
+      "id": "o_eb77d896ca",
+      "number": 1003,
+      "table": "5",
+      "items": [
+        {
+          "id": "p_seed1",
+          "name": "Qo'y go'shti kabob",
+          "price": 28000,
+          "qty": 1
+        }
+      ],
+      "note": "",
+      "guest": "",
+      "total": 28000,
+      "status": "ready",
+      "createdAt": 1796821429112,
+      "updatedAt": 1796821566955
+    },
+    {
+      "id": "o_7eea23b0b0",
+      "number": 1002,
+      "table": "5",
+      "items": [
+        {
+          "id": "p_seed4",
+          "name": "To'y oshi",
+          "price": 45000,
+          "qty": 1
+        }
+      ],
+      "note": "",
+      "guest": "",
+      "total": 45000,
+      "status": "ready",
+      "createdAt": 1796821330425,
+      "updatedAt": 1796823138197
+    },
+    {
+      "id": "o_d9f8801755",
+      "number": 1001,
+      "table": "5",
+      "items": [
+        {
+          "id": "p_seed3",
+          "name": "Assorti kabob",
+          "price": 145000,
+          "qty": 1
+        },
+        {
+          "id": "p_seed4",
+          "name": "To'y oshi",
+          "price": 45000,
+          "qty": 1
+        },
+        {
+          "id": "p_seed11",
+          "name": "Mastava",
+          "price": 30000,
+          "qty": 1
+        },
+        {
+          "id": "p_seed12",
+          "name": "Qo'y sho'rva",
+          "price": 36000,
+          "qty": 3
+        }
+      ],
+      "note": "",
+      "guest": "",
+      "total": 328000,
+      "status": "served",
+      "createdAt": 1796820349776,
+      "updatedAt": 1796821022344
+    }
+  ],
+  "orderSeq": 1008,
+  "calls": [
+    {
+      "id": "k_7e37a17368",
+      "table": "5",
+      "type": "waiter",
+      "status": "done",
+      "createdAt": 1796827353860,
+      "doneAt": 1796827373148
+    },
+    {
+      "id": "k_43e4b86e1d",
+      "table": "7",
+      "type": "waiter",
+      "status": "done",
+      "createdAt": 1796825810562,
+      "doneAt": 1796827445081
+    },
+    {
+      "id": "k_55b5347095",
+      "table": "7",
+      "type": "bill",
+      "status": "done",
+      "createdAt": 1796824204728,
+      "doneAt": 1796824222506
+    }
+  ]
+}
